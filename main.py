@@ -8,8 +8,7 @@ app = FastAPI()
 # --- CONFIGURATION ---
 # We are temporarily putting a dummy origin here just to get the app running.
 # We will change this once we find the real one in the logs!
-ALLOWED_ORIGIN = "https://temporary-dummy-origin.com" 
-
+ALLOWED_ORIGIN = "https://dash-1y53ux.example.com"
 # Replace this with your logged-in email address
 YOUR_EMAIL = "23f2005609@ds.study.iitm.ac.in"
 
